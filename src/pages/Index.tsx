@@ -1,18 +1,36 @@
-// Update this page (the content is just a fallback if you fail to update the page)
-
-import { MadeWithDyad } from "@/components/made-with-dyad";
+import { useState, useCallback } from "react";
+import { SiteHeader } from "@/components/portfolio/SiteHeader";
+import { HeroSection } from "@/components/portfolio/HeroSection";
+import { PresentationSection } from "@/components/portfolio/PresentationSection";
+import { CompetencesSection } from "@/components/portfolio/CompetencesSection";
+import { GallerySection } from "@/components/portfolio/GallerySection";
+import { CtaSection } from "@/components/portfolio/CtaSection";
+import { SiteFooter } from "@/components/portfolio/SiteFooter";
+import type { GalleryTab } from "@/components/portfolio/GallerySection";
 
 const Index = () => {
+  const [galleryTab, setGalleryTab] = useState<GalleryTab>("tous");
+
+  const handleGallerySelect = useCallback((tab: GalleryTab) => {
+    setGalleryTab(tab);
+    const el = document.getElementById("galerie");
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, []);
+
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-gray-600">
-          Start building your amazing project here!
-        </p>
-      </div>
-      <MadeWithDyad />
-    </div>
+    <>
+      <SiteHeader onGallerySelect={handleGallerySelect} />
+      <main className="pt-16">
+        <HeroSection />
+        <PresentationSection />
+        <CompetencesSection />
+        <GallerySection activeTab={galleryTab} onTabChange={setGalleryTab} />
+        <CtaSection />
+      </main>
+      <SiteFooter />
+    </>
   );
 };
 

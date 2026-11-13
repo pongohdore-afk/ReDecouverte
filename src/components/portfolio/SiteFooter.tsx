@@ -1,0 +1,53 @@
+import { ArrowUpRightIcon } from "@/components/portfolio/icons";
+
+export function SiteFooter() {
+  return (
+    <footer
+      className="bg-ink-950 text-slate-400 py-12 px-4 sm:px-6 lg:px-8 border-t border-white/10"
+      data-purpose="site-footer"
+    >
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+        {/* Brand & Copyright */}
+        <div className="text-center md:text-left">
+          <p className="text-lg font-black font-syne text-white tracking-wider uppercase">
+            NGANG PONGOH PHILIPPE EMMANUEL
+          </p>
+          <p className="text-xs text-slate-500 mt-1">Graphiste &nbsp; • Cameroun • 2025 ©</p>
+        </div>
+
+        {/* Footer Contact Recap */}
+        <div className="flex flex-wrap items-center justify-center gap-6 text-xs font-mono">
+          <a className="hover:text-white transition-colors" href="tel:+237690974229">Tél: +237 690-97-42-29</a>
+          <span>•</span>
+          <a
+            className="hover:text-green-400 transition-colors"
+            href="https://wa.me/237690974229"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            WhatsApp: +237 690-97-42-29
+          </a>
+          <span>•</span>
+          <a
+            className="hover:text-yellow-400 transition-colors"
+            href="mailto:thegraphist9@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            thegraphist9@gmail.com
+          </a>
+        </div>
+
+        {/* Back to top button */}
+        <a
+          aria-label="Remonter en haut de page"
+          className="text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-colors flex items-center gap-1.5"
+          href="#hero"
+        >
+          <span>Haut de page</span>
+          <ArrowUpRightIcon className="w-3.5 h-3.5" />
+        </a>
+      </div>
+    </footer>
+  );
+}
