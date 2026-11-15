@@ -96,20 +96,18 @@ export function GallerySection({ activeTab, onTabChange }: GallerySectionProps) 
               data-category={project.category}
             >
               <div
-                className={`relative overflow-hidden bg-black/40 flex items-center justify-center p-3 ${
-                  project.category === "chartes"
-                    ? "aspect-[4/3]"
-                    : "aspect-[3/4]"
-                }`}
-              >
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className={`w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl ${
-                    project.category === "chartes" ? "" : "object-contain"
-                  }`}
-                  loading="lazy"
-                />
+                              className={`relative overflow-hidden bg-black/40 flex items-center justify-center p-3 ${
+                                project.category === "chartes"
+                                  ? "aspect-[4/3] sm:aspect-[16/10]"
+                                  : "aspect-[3/4]"
+                              }`}
+                            >
+                              <img
+                                src={project.image}
+                                alt={project.title}
+                                className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl"
+                                loading="lazy"
+                              />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
                   <span className="text-xs uppercase tracking-wider text-white font-mono bg-cyan-600 px-2.5 py-1 rounded-full">
                     {categoryLabels[project.category]}

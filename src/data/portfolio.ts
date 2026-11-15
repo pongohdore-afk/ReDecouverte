@@ -147,8 +147,7 @@ export const projects: Project[] = [
     category: "chartes",
     tag: "IDENTITÉ VISUELLE • PACKAGING",
     description: "Charte graphique et système de marque pour Terenza Coffee — packaging produit et univers café.",
-    image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuA4qPV6_Oomx8fSFQ5TsuDKgPbJRR2dT7FLgxs88sTfB2RfPo8JLiFCdJcKKbRm3ycPCA-P40lJzgsuTKYn1jDY6IIbVij8qHwPwlL7zdMg9aCV9uZKbzg6Aaunhtfg2Sf09kbhE6mgPZjKEz4hhyCxHYbOTxoHaO_RaKQBlqGLkBwjn4kiVSrf-G2oq1i028HRuPqXSzsIx9hgWexRLKkUkEa0EDJNFa19WASUWl2xNYqzin5MXXWy_wAZdSG28J33OnI",
+    image: "/images/charte-terenza.png",
   },
 ];
 
