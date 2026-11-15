@@ -1,4 +1,4 @@
-export type GalleryCategory = "affiches" | "publicite" | "mockups";
+export type GalleryCategory = "affiches" | "publicite" | "mockups" | "chartes";
 
 export interface Project {
   id: string;
@@ -14,12 +14,14 @@ export const galleryTabs: { id: "tous" | GalleryCategory; label: string }[] = [
   { id: "publicite", label: "Publicité" },
   { id: "affiches", label: "Affiches & Visuels" },
   { id: "mockups", label: "Mockups" },
+  { id: "chartes", label: "Charte Graphique" },
 ];
 
 export const categoryLabels: Record<GalleryCategory, string> = {
   affiches: "Affiches & Visuels",
   publicite: "Publicité",
   mockups: "Mockups",
+  chartes: "Charte Graphique",
 };
 
 export const projects: Project[] = [
@@ -128,6 +130,23 @@ export const projects: Project[] = [
     category: "mockups",
     tag: "MOCKUPS & PACKAGING",
     description: "Gobelet Mockup - Packaging & Design produit café",
+    image:
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuA4qPV6_Oomx8fSFQ5TsuDKgPbJRR2dT7FLgxs88sTfB2RfPo8JLiFCdJcKKbRm3ycPCA-P40lJzgsuTKYn1jDY6IIbVij8qHwPwlL7zdMg9aCV9uZKbzg6Aaunhtfg2Sf09kbhE6mgPZjKEz4hhyCxHYbOTxoHaO_RaKQBlqGLkBwjn4kiVSrf-G2oq1i028HRuPqXSzsIx9hgWexRLKkUkEa0EDJNFa19WASUWl2xNYqzin5MXXWy_wAZdSG28J33OnI",
+  },
+  {
+    id: "oria-charte",
+    title: "Oria — Charte Graphique",
+    category: "chartes",
+    tag: "IDENTITÉ VISUELLE • ACADÉMIQUE",
+    description: "Charte graphique complète du projet Oria — application d'orientation des futurs bacheliers, IUT de Douala.",
+    image: "/images/charte-oria.png",
+  },
+  {
+    id: "terenaza-charte",
+    title: "Terenza Coffee — Charte Graphique",
+    category: "chartes",
+    tag: "IDENTITÉ VISUELLE • PACKAGING",
+    description: "Charte graphique et système de marque pour Terenza Coffee — packaging produit et univers café.",
     image:
       "https://lh3.googleusercontent.com/aida-public/AB6AXuA4qPV6_Oomx8fSFQ5TsuDKgPbJRR2dT7FLgxs88sTfB2RfPo8JLiFCdJcKKbRm3ycPCA-P40lJzgsuTKYn1jDY6IIbVij8qHwPwlL7zdMg9aCV9uZKbzg6Aaunhtfg2Sf09kbhE6mgPZjKEz4hhyCxHYbOTxoHaO_RaKQBlqGLkBwjn4kiVSrf-G2oq1i028HRuPqXSzsIx9hgWexRLKkUkEa0EDJNFa19WASUWl2xNYqzin5MXXWy_wAZdSG28J33OnI",
   },

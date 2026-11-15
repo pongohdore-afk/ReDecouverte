@@ -71,18 +71,43 @@ export function GallerySection({ activeTab, onTabChange }: GallerySectionProps) 
           ))}
         </div>
 
-        <div id="gallery-grid" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {activeTab === "chartes" && (
+          <div className="mb-10 border-b border-white/10 pb-5">
+            <span className="text-xs uppercase tracking-widest font-bold text-cyan-300 block mb-1">
+              Sous-section • Identité de marque
+            </span>
+            <p className="text-slate-400 text-sm max-w-lg">
+              Systèmes visuels complets : logotypes, codes couleurs, typographies et applications
+              sur supports print et digitaux.
+            </p>
+          </div>
+        )}
+
+        <div
+          id="gallery-grid"
+          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ${
+            activeTab === "chartes" ? "lg:grid-cols-2" : ""
+          }`}
+        >
           {visibleProjects.map((project) => (
             <div
               key={project.id}
               className="gallery-item group relative overflow-hidden rounded-2xl bg-ink-850 border border-white/10 hover:border-cyan-400/40 transition-all duration-300 flex flex-col glass-panel-hover"
               data-category={project.category}
             >
-              <div className="relative overflow-hidden bg-black/40 aspect-[3/4] flex items-center justify-center p-3">
+              <div
+                className={`relative overflow-hidden bg-black/40 flex items-center justify-center p-3 ${
+                  project.category === "chartes"
+                    ? "aspect-[4/3]"
+                    : "aspect-[3/4]"
+                }`}
+              >
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl"
+                  className={`w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-xl ${
+                    project.category === "chartes" ? "" : "object-contain"
+                  }`}
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
