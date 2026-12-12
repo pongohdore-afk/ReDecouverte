@@ -1,4 +1,4 @@
-export type GalleryCategory = "affiches" | "publicite" | "mockups" | "chartes";
+export type GalleryCategory = "affiches" | "publicite" | "mockups" | "chartes" | "integration-web";
 
 export interface Project {
   id: string;
@@ -7,6 +7,7 @@ export interface Project {
   tag: string;
   description: string;
   image: string;
+  externalUrl?: string;
 }
 
 export const galleryTabs: { id: "tous" | GalleryCategory; label: string }[] = [
@@ -15,6 +16,7 @@ export const galleryTabs: { id: "tous" | GalleryCategory; label: string }[] = [
   { id: "affiches", label: "Affiches & Visuels" },
   { id: "mockups", label: "Mockups" },
   { id: "chartes", label: "Charte Graphique" },
+  { id: "integration-web", label: "Intégration Web" },
 ];
 
 export const categoryLabels: Record<GalleryCategory, string> = {
@@ -22,6 +24,7 @@ export const categoryLabels: Record<GalleryCategory, string> = {
   publicite: "Publicité",
   mockups: "Mockups",
   chartes: "Charte Graphique",
+  "integration-web": "Intégration Web",
 };
 
 export const projects: Project[] = [
@@ -204,6 +207,16 @@ export const projects: Project[] = [
     tag: "IDENTITÉ VISUELLE • PACKAGING",
     description: "Charte graphique et système de marque pour Terenza Coffee — packaging produit et univers café.",
     image: "/images/charte-terenza.png",
+  },
+  {
+    id: "etat-civil-rdv",
+    title: "État Civil — Prise de Rendez-vous",
+    category: "integration-web",
+    tag: "INTÉGRATION WEB • ÉTAT CIVIL",
+    description:
+      "Plateforme de prise et gestion de rendez-vous pour l'état civil avec suivi de dossier en ligne pour les internautes. Gestion et exportation de la base de données utilisateurs. Système de prévention automatique pour la délivrance des documents administratifs. Interface complète dédiée aux services d'état civil. Déploiement en production accessible via le lien ci-dessous.",
+    image: "/placeholder.svg",
+    externalUrl: "https://ais-pre-os3kvoiuziw63zxkren2hv-1001981724315.europe-west2.run.app/",
   },
 ];
 

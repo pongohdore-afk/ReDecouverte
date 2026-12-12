@@ -82,58 +82,117 @@ export function GallerySection({ activeTab, onTabChange }: GallerySectionProps) 
             </p>
           </div>
         )}
+        {activeTab === "integration-web" && (
+          <div className="mb-10 border-b border-white/10 pb-5">
+            <span className="text-xs uppercase tracking-widest font-bold text-cyan-300 block mb-1">
+              Sous-section • Intégration Web
+            </span>
+            <p className="text-slate-400 text-sm max-w-lg">
+              Développement et intégration de solutions web pour institutions et services publics.
+              Plateformes sur mesure avec gestion de base de données et suivi utilisateur.
+            </p>
+          </div>
+        )}
 
         <div
           id="gallery-grid"
           className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ${
-            activeTab === "chartes" ? "lg:grid-cols-2" : ""
+            activeTab === "chartes" || activeTab === "integration-web" ? "lg:grid-cols-2" : ""
           }`}
         >
-          {visibleProjects.map((project) => (
-            <div
-              key={project.id}
-              className="gallery-item group relative overflow-hidden rounded-2xl bg-ink-850 border border-white/10 hover:border-cyan-400/40 transition-all duration-300 flex flex-col glass-panel-hover"
-              data-category={project.category}
-            >
+          {visibleProjects.map((project) => {
+            const isExternal = Boolean(project.externalUrl);
+            return (
               <div
-                              className={`relative overflow-hidden bg-black/40 flex items-center justify-center p-3 ${
-                                project.category === "chartes"
-                                  ? "aspect-[4/3] sm:aspect-[16/10]"
-                                  : "aspect-[3/4]"
-                              }`}
-                            >
-                              <img
-                                src={project.image}
-                                alt={project.title}
-                                className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl"
-                                loading="lazy"
-                              />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                  <span className="text-xs uppercase tracking-wider text-white font-mono bg-cyan-600 px-2.5 py-1 rounded-full">
-                    {categoryLabels[project.category]}
-                  </span>
-                </div>
-                <button
-                  onClick={() => openLightbox(project.image, project.title)}
-                  className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity p-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white"
-                  aria-label={`Agrandir ${project.title}`}
-                >
-                  <ArrowUpRightIcon className="w-3.5 h-3.5" />
-                </button>
+                key={project.id}
+                className="gallery-item group relative overflow-hidden rounded-2xl bg-ink-850 border border-white/10 hover:border-cyan-400/40 transition-all duration-300 flex flex-col glass-panel-hover"
+                data-category={project.category}
+              >
+                {isExternal ? (
+                  <a
+                    href={project.externalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block"
+                  >
+                    <div
+                      className={`relative overflow-hidden bg-black/40 flex items-center justify-center p-3 ${
+                        project.category === "chartes" || project.category === "integration-web"
+                          ? "aspect-[4/3] sm:aspect-[16/10]"
+                          : "aspect-[3/4]"
+                      }`}
+                    >
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                        <span className="text-xs uppercase tracking-wider text-white font-mono bg-cyan-600 px-2.5 py-1 rounded-full">
+                          {categoryLabels[project.category]}
+                        </span>
+                      </div>
+                      <div className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity p-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white">
+                        <ArrowUpRightIcon className="w-3.5 h-3.5" />
+                      </div>
+                    </div>
+                    <div className="p-4 flex flex-col justify-between flex-grow">
+                      <div>
+                        <span className="text-xs text-cyan-400 font-semibold tracking-wider uppercase">
+                          {project.tag}
+                        </span>
+                        <h4 className="text-white font-bold text-lg mt-1 group-hover:text-cyan-400 transition-colors">
+                          {project.title}
+                        </h4>
+                        <p className="text-slate-400 text-sm mt-1">{project.description}</p>
+                      </div>
+                    </div>
+                  </a>
+                ) : (
+                  <>
+                    <div
+                      className={`relative overflow-hidden bg-black/40 flex items-center justify-center p-3 ${
+                        project.category === "chartes"
+                          ? "aspect-[4/3] sm:aspect-[16/10]"
+                          : "aspect-[3/4]"
+                      }`}
+                    >
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                        <span className="text-xs uppercase tracking-wider text-white font-mono bg-cyan-600 px-2.5 py-1 rounded-full">
+                          {categoryLabels[project.category]}
+                        </span>
+                      </div>
+                      <button
+                        onClick={() => openLightbox(project.image, project.title)}
+                        className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity p-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white"
+                        aria-label={`Agrandir ${project.title}`}
+                      >
+                        <ArrowUpRightIcon className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+                    <div className="p-4 flex flex-col justify-between flex-grow">
+                      <div>
+                        <span className="text-xs text-cyan-400 font-semibold tracking-wider uppercase">
+                          {project.tag}
+                        </span>
+                        <h4 className="text-white font-bold text-lg mt-1 group-hover:text-cyan-400 transition-colors">
+                          {project.title}
+                        </h4>
+                        <p className="text-slate-400 text-sm mt-1">{project.description}</p>
+                      </div>
+                    </div>
+                  </>
+                )}
               </div>
-              <div className="p-4 flex flex-col justify-between flex-grow">
-                <div>
-                  <span className="text-xs text-cyan-400 font-semibold tracking-wider uppercase">
-                    {project.tag}
-                  </span>
-                  <h4 className="text-white font-bold text-lg mt-1 group-hover:text-cyan-400 transition-colors">
-                    {project.title}
-                  </h4>
-                  <p className="text-slate-400 text-sm mt-1">{project.description}</p>
-                </div>
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
 
