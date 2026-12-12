@@ -147,6 +147,10 @@ export function GallerySection({ activeTab, onTabChange }: GallerySectionProps) 
                         </h4>
                         <p className="text-slate-400 text-sm mt-1">{project.description}</p>
                       </div>
+                      <span className="inline-flex items-center gap-2 mt-4 px-4 py-2 rounded-full bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold uppercase tracking-wider transition-colors w-fit">
+                        Visiter le site
+                        <ArrowUpRightIcon className="w-3.5 h-3.5" />
+                      </span>
                     </div>
                   </a>
                 ) : (
