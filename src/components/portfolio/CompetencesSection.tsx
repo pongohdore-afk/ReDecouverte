@@ -10,7 +10,7 @@ const skills = [
   "Graphic Design",
   "Poster & Flyers Design",
   "Logos",
-  "Impression & Pré-presse",
+  "charte graphique",
 ];
 
 const interests = [
