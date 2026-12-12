@@ -58,7 +58,7 @@ export function PresentationSection() {
               <Reveal delay={120}>
                 <p className="text-lg sm:text-xl text-slate-300 font-normal leading-relaxed text-justify sm:text-left">
                   Je me nomme NGANG PONGOH PHILIIPE EMMANUEL,&nbsp; etudiant dans les Metiers du Multimedia et de l&apos;Internet me specialisant en tant que&nbsp;&nbsp;
-                  <span className="text-cyan-400 font-medium">graphiste/ designeur</span>&nbsp;Camerounais. J&apos;ai entamé cette voie il y&apos;a de cela <strong className="text-white font-bold">1 an</strong>&nbsp;et c&apos;est toujours une découverte pour moi chaque jour que j&apos;entame un nouveau projet.
+                  <span className="text-cyan-400 font-medium">graphiste/ designeur</span>&nbsp;Camerounais. J&apos;ai debute cette voie il y&apos;a <strong className="text-white font-bold">1 an</strong>&nbsp;et c&apos;est toujours une découverte pour moi a chaque fois que j&apos;entame un nouveau projet.
                 </p>
                 <p className="text-base sm:text-lg text-slate-400 font-normal leading-relaxed mt-4 text-justify sm:text-left">
                   Quand ma passion pour l&apos;art et le graphisme se sont réunis, je n&apos;ai jamais pris autant de plaisir à donner vie à ce que l&apos;être humain peut imaginer.
