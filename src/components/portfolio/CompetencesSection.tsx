@@ -3,6 +3,7 @@ import { Reveal } from "@/components/portfolio/Reveal";
 const softwares = [
   { short: "Ps", name: "Photoshop", color: "#31A8FF", border: "border-sky-500/40", shadow: "shadow-sky-950/30" },
   { short: "Ai", name: "Illustrator", color: "#FF9A00", border: "border-amber-600/40", shadow: "shadow-amber-950/30" },
+  { short: "VS", name: "Visual Studio Code", color: "#007ACC", border: "border-blue-500/40", shadow: "shadow-blue-950/30" },
 ];
 
 const skills = [
