@@ -14,6 +14,7 @@ const PRECACHE_URLS = [
   "/",
   "/index.html",
   "/manifest.webmanifest",
+  "/icons/pwa-icon.png",
   "/logo/logo-secondaire-3.png",
   "/logo/logo-principal.png",
   "/offline.html",

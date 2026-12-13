@@ -14,19 +14,13 @@
   "categories": ["travel", "lifestyle", "entertainment"],
   "icons": [
     {
-      "src": "/logo/logo-secondaire-3.png",
+      "src": "/icons/pwa-icon.png",
       "sizes": "any",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/logo/logo-secondaire-1.png",
-      "sizes": "any",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/logo/logo-secondaire-2.png",
+      "src": "/icons/pwa-icon.png",
       "sizes": "any",
       "type": "image/png",
       "purpose": "maskable"
@@ -38,14 +32,14 @@
       "short_name": "Explorer",
       "description": "Découvrir les régions et adresses du Cameroun",
       "url": "/explorer",
-      "icons": [{ "src": "/logo/logo-secondaire-3.png", "sizes": "any", "type": "image/png" }]
+      "icons": [{ "src": "/icons/pwa-icon.png", "sizes": "any", "type": "image/png" }]
     },
     {
       "name": "Suivi",
       "short_name": "Suivi",
       "description": "Suivre vos demandes avec vos codes RD-2026",
       "url": "/suivi",
-      "icons": [{ "src": "/logo/logo-secondaire-3.png", "sizes": "any", "type": "image/png" }]
+      "icons": [{ "src": "/icons/pwa-icon.png", "sizes": "any", "type": "image/png" }]
     }
   ]
 }
