@@ -1,4 +1,6 @@
+import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
+import { getTransparentLogo } from "@/utils/removeBackground";
 
 interface LogoProps {
   className?: string;
@@ -10,6 +12,9 @@ interface LogoProps {
    * - 'green'  : fond vert #135B38 → logo secondaire 2 (R crème)
    * - 'dark'   : fond sombre #332010 → logo secondaire 4 (R orange)
    * - 'principal' : logo principal horizontal (R + « e-Découverte »)
+   *
+   * Le fond uni de chaque fichier est automatiquement détouré
+   * (transparence) pour une intégration naturelle sur n'importe quel fond.
    */
   variant?: "light" | "orange" | "green" | "dark" | "principal";
 }
@@ -42,11 +47,29 @@ export function Logo({
   size = "md",
   variant = "light",
 }: LogoProps) {
+  const src = VARIANT_SRC[variant];
+  const [transparentSrc, setTransparentSrc] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    getTransparentLogo(src).then((result) => {
+      if (!cancelled) setTransparentSrc(result);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [src]);
+
   return (
     <img
-      src={VARIANT_SRC[variant]}
+      src={transparentSrc ?? src}
       alt={VARIANT_ALT[variant]}
-      className={cn(SIZE_MAP[size], "object-contain shrink-0", className)}
+      className={cn(
+        SIZE_MAP[size],
+        "object-contain shrink-0 transition-opacity duration-300",
+        transparentSrc ? "opacity-100" : "opacity-0",
+        className
+      )}
       draggable={false}
     />
   );

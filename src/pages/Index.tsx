@@ -41,6 +41,10 @@ export default function Index() {
                   Cameroun · 10 régions
                 </span>
               </div>
+              {/* Déclinaison crème détourée, directement sur le fond vert */}
+              <div className="mb-5 hidden md:block">
+                <Logo size="md" variant="green" />
+              </div>
               <h1 className="font-baloo font-bold text-white text-3xl md:text-5xl leading-tight max-w-2xl">
                 Redécouvrez le Cameroun,{" "}
                 <span className="text-[#FF7A00]">une région à la fois</span>

@@ -101,12 +101,10 @@ export function AuthForm() {
 
   return (
     <div className="w-full max-w-md mx-auto">
-      {/* Logo principal + titre */}
+      {/* Logo principal détouré + titre */}
       <div className="text-center mb-8">
         <div className="flex justify-center mb-5">
-          <span className="bg-white rounded-3xl px-6 py-4 shadow-sm border border-[#332010]/8">
-            <Logo size="xl" variant="principal" />
-          </span>
+          <Logo size="xl" variant="principal" />
         </div>
         <p className="text-sm text-[#332010]/60 font-outfit">
           Le Cameroun, ses cultures et ses villes — à portée de main.
