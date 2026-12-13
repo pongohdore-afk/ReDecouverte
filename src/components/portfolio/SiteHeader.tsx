@@ -13,6 +13,10 @@ interface NavLink {
 export function SiteHeader({ onGallerySelect }: { onGallerySelect?: (cat: string) => void }) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
+  const whatsappMessage =
+    "Bonjour Monsieur NGANG PONGOH, je me permets de vous contacter via votre site portfolio pour une demande de prestation en graphisme et développement web. Je reste dans l'attente de votre retour.";
+  const whatsappUrl = `https://wa.me/237690974229?text=${encodeURIComponent(whatsappMessage)}`;
+
   const navLinks: NavLink[] = [
     { href: "#hero", label: "Accueil" },
     { href: "#presentation", label: "Présentation" },
@@ -104,7 +108,7 @@ export function SiteHeader({ onGallerySelect }: { onGallerySelect?: (cat: string
           {/* WhatsApp CTA */}
           <a
             className="flex items-center gap-2 text-slate-400 dark:text-slate-600 hover:text-cyan-400 transition-colors"
-            href="https://wa.me/237690974229"
+            href={whatsappUrl}
             rel="noopener noreferrer"
             target="_blank"
             title="Contacter sur WhatsApp"

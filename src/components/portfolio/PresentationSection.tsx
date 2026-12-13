@@ -3,6 +3,10 @@ import { WhatsAppIcon } from "@/components/portfolio/icons";
 import { portraitImage } from "@/data/portfolio";
 
 export function PresentationSection() {
+  const whatsappMessage =
+    "Bonjour Monsieur NGANG PONGOH, je me permets de vous contacter via votre site portfolio pour une demande de prestation en graphisme et développement web. Je reste dans l'attente de votre retour.";
+  const whatsappUrl = `https://wa.me/237690974229?text=${encodeURIComponent(whatsappMessage)}`;
+
   return (
     <section
       className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-ink-950 relative overflow-hidden border-b border-white/10"
@@ -79,7 +83,7 @@ export function PresentationSection() {
                   {/* WhatsApp */}
                   <a
                     className="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-green-600/20 hover:border-green-500/50 border border-white/5 transition-all group"
-                    href="https://wa.me/237690974229"
+                    href={whatsappUrl}
                     rel="noopener noreferrer"
                     target="_blank"
                   >

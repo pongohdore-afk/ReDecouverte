@@ -1,6 +1,10 @@
 import { ArrowUpRightIcon } from "@/components/portfolio/icons";
 
 export function SiteFooter() {
+  const whatsappMessage =
+    "Bonjour Monsieur NGANG PONGOH, je me permets de vous contacter via votre site portfolio pour une demande de prestation en graphisme et développement web. Je reste dans l'attente de votre retour.";
+  const whatsappUrl = `https://wa.me/237690974229?text=${encodeURIComponent(whatsappMessage)}`;
+
   return (
     <footer
       className="bg-ink-950 text-slate-400 py-12 px-4 sm:px-6 lg:px-8 border-t border-white/10"
@@ -21,7 +25,7 @@ export function SiteFooter() {
           <span>•</span>
           <a
             className="hover:text-green-400 transition-colors"
-            href="https://wa.me/237690974229"
+            href={whatsappUrl}
             rel="noopener noreferrer"
             target="_blank"
           >

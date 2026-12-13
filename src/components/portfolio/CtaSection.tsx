@@ -2,6 +2,10 @@ import { Reveal } from "@/components/portfolio/Reveal";
 import { WhatsAppIcon } from "@/components/portfolio/icons";
 
 export function CtaSection() {
+  const whatsappMessage =
+    "Bonjour Monsieur NGANG PONGOH, je me permets de vous contacter via votre site portfolio pour une demande de prestation en graphisme et développement web. Je reste dans l'attente de votre retour.";
+  const whatsappUrl = `https://wa.me/237690974229?text=${encodeURIComponent(whatsappMessage)}`;
+
   return (
     <section className="py-16 bg-ink-950 border-t border-white/10 px-4 text-center" data-purpose="hire-cta">
       <div className="max-w-4xl mx-auto">
@@ -17,7 +21,7 @@ export function CtaSection() {
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a
               className="px-6 py-3.5 rounded-full bg-green-600 hover:bg-green-500 text-white font-bold text-sm tracking-wide inline-flex items-center gap-2 shadow-lg shadow-green-900/30 transition-transform hover:-translate-y-0.5"
-              href="https://wa.me/237690974229"
+              href={whatsappUrl}
               rel="noopener noreferrer"
               target="_blank"
             >
