@@ -15,13 +15,13 @@
   "icons": [
     {
       "src": "/icons/pwa-icon.png",
-      "sizes": "any",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
       "src": "/icons/pwa-icon.png",
-      "sizes": "any",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     }
@@ -32,14 +32,14 @@
       "short_name": "Explorer",
       "description": "Découvrir les régions et adresses du Cameroun",
       "url": "/explorer",
-      "icons": [{ "src": "/icons/pwa-icon.png", "sizes": "any", "type": "image/png" }]
+      "icons": [{ "src": "/icons/pwa-icon.png", "sizes": "512x512", "type": "image/png" }]
     },
     {
       "name": "Suivi",
       "short_name": "Suivi",
       "description": "Suivre vos demandes avec vos codes RD-2026",
       "url": "/suivi",
-      "icons": [{ "src": "/icons/pwa-icon.png", "sizes": "any", "type": "image/png" }]
+      "icons": [{ "src": "/icons/pwa-icon.png", "sizes": "512x512", "type": "image/png" }]
     }
   ]
 }
