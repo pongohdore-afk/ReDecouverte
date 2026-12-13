@@ -7,6 +7,10 @@ export function PresentationSection() {
     "Bonjour Monsieur NGANG PONGOH, je me permets de vous contacter via votre site portfolio pour une demande de prestation en graphisme et développement web. Je reste dans l'attente de votre retour.";
   const whatsappUrl = `https://wa.me/237690974229?text=${encodeURIComponent(whatsappMessage)}`;
 
+  const emailMessage =
+    "Bonjour Monsieur NGANG PONGOH,\n\nJe souhaite vous contacter concernant un projet graphique/web. Merci de me répondre dès que possible.\n\nCordialement,";
+  const emailUrl = `mailto:thegraphist9@gmail.com?subject=${encodeURIComponent("Contact depuis votre portfolio")}&body=${encodeURIComponent(emailMessage)}`;
+
   return (
     <section
       className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-ink-950 relative overflow-hidden border-b border-white/10"
@@ -114,7 +118,7 @@ export function PresentationSection() {
                 {/* Email Row */}
                 <a
                   className="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/5 transition-all group mt-3"
-                  href="mailto:thegraphist9@gmail.com"
+                  href={emailUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                 >

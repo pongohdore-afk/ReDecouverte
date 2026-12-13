@@ -5,6 +5,10 @@ export function SiteFooter() {
     "Bonjour Monsieur NGANG PONGOH, je me permets de vous contacter via votre site portfolio pour une demande de prestation en graphisme et développement web. Je reste dans l'attente de votre retour.";
   const whatsappUrl = `https://wa.me/237690974229?text=${encodeURIComponent(whatsappMessage)}`;
 
+  const emailMessage =
+    "Bonjour Monsieur NGANG PONGOH,\n\nJe souhaite vous contacter concernant un projet graphique/web. Merci de me répondre dès que possible.\n\nCordialement,";
+  const emailUrl = `mailto:thegraphist9@gmail.com?subject=${encodeURIComponent("Contact depuis votre portfolio")}&body=${encodeURIComponent(emailMessage)}`;
+
   return (
     <footer
       className="bg-ink-950 text-slate-400 py-12 px-4 sm:px-6 lg:px-8 border-t border-white/10"
@@ -34,7 +38,7 @@ export function SiteFooter() {
           <span>•</span>
           <a
             className="hover:text-yellow-400 transition-colors"
-            href="mailto:thegraphist9@gmail.com"
+            href={emailUrl}
             target="_blank"
             rel="noopener noreferrer"
           >
