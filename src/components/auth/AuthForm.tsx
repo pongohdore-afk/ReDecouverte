@@ -101,15 +101,14 @@ export function AuthForm() {
 
   return (
     <div className="w-full max-w-md mx-auto">
-      {/* Logo + titre */}
+      {/* Logo principal + titre */}
       <div className="text-center mb-8">
-        <div className="flex justify-center mb-4">
-          <Logo size="lg" variant="light" />
+        <div className="flex justify-center mb-5">
+          <span className="bg-white rounded-3xl px-6 py-4 shadow-sm border border-[#332010]/8">
+            <Logo size="xl" variant="principal" />
+          </span>
         </div>
-        <h1 className="font-baloo font-bold text-3xl text-[#135B38]">
-          Re-Découverte
-        </h1>
-        <p className="text-sm text-[#332010]/60 mt-2 font-outfit">
+        <p className="text-sm text-[#332010]/60 font-outfit">
           Le Cameroun, ses cultures et ses villes — à portée de main.
         </p>
       </div>

@@ -33,9 +33,11 @@ export default function Index() {
               />
             </div>
             <div className="relative px-6 py-10 md:py-16 md:px-12">
-              <div className="flex items-center gap-3 mb-4">
-                <Logo size="md" variant="green" />
-                <span className="bg-[#FF7A00] text-white text-[10px] font-montserrat font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+              <div className="flex flex-wrap items-center gap-3 mb-5">
+                <span className="bg-[#F7F3EB] rounded-2xl px-4 py-2.5 shadow-lg">
+                  <Logo size="lg" variant="principal" />
+                </span>
+                <span className="bg-[#FF7A00] text-white text-[10px] font-montserrat font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">
                   Cameroun · 10 régions
                 </span>
               </div>
