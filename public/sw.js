@@ -4,7 +4,7 @@
  * Stale-While-Revalidate pour les images. Fallback hors ligne propre.
  */
 
-const CACHE_VERSION = "rd-v1";
+const CACHE_VERSION = "rd-v2";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const IMAGE_CACHE = `${CACHE_VERSION}-images`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;

@@ -1,0 +1,674 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>NGANG PONGOH PHILIPPE EMMANUEL, graphiste, designer &amp; Portfolio 2026</title>
+<!-- Favicon placeholder meta -->
+<meta content="Portfolio de NGANG PONGOH, graphiste, designer Camerounais. Une passion au service de la création visuelle." name="description">
+<!-- Fonts: Syne & Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Syne:wght@700;800;900&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#0a0a0c',
+              dark: '#121318',
+              blue: '#0026a8',
+              deepblue: '#05133d',
+              accent: '#2563eb',
+              light: '#f5f4ef',
+              cream: '#efece4',
+              bfRed: '#DE3831',
+              bfGreen: '#009E49',
+              bfYellow: '#FCD116'
+            }
+          },
+          fontFamily: {
+            syne: ['Syne', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: Custom CSS Styling -->
+<style data-purpose="custom-textures-and-animations">
+    /* Subtle Halftone Pattern matching Cover Image */
+    .bg-halftone {
+      background-color: #f4f2ea;
+      background-image: radial-gradient(#1f242d 0.85px, transparent 0.85px), radial-gradient(#1f242d 0.85px, #f4f2ea 0.85px);
+      background-size: 16px 16px;
+      background-position: 0 0, 8px 8px;
+    }
+
+    /* Textured noise effect for dark panels */
+    .bg-dark-mesh {
+      background: radial-gradient(circle at 10% 20%, rgba(30, 58, 138, 0.45) 0%, transparent 40%),
+                  radial-gradient(circle at 90% 80%, rgba(220, 38, 38, 0.25) 0%, transparent 40%),
+                  #0c0d12;
+    }
+
+    /* Glassmorphism containers from original layouts */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
+    }
+
+    .glass-nav {
+      background: rgba(15, 17, 23, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Custom smooth transition for portfolio filters */
+    .portfolio-item {
+      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Animated pulse dot */
+    @keyframes pulse-subtle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.15); }
+    }
+    .pulse-dot {
+      animation: pulse-subtle 2.5s infinite ease-in-out;
+    }
+  </style>
+<!-- END: Custom CSS Styling -->
+</head>
+<body class="bg-brand-black text-slate-100 font-sans antialiased selection:bg-brand-accent selection:text-white pb-24 lg:pb-0" style="overflow: auto;">
+<!-- BEGIN: TopBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/90 dark:bg-brand-black/90 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800 transition-colors" data-purpose="site-header">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+<!-- Top Left: Minimalistic dots from artwork -->
+<a aria-label="NGANG PONGOH PHILIPPE EMMANUEL Accueil" class="flex items-center gap-2 group" href="#hero">
+<div class="flex items-center gap-1.5" data-purpose="decorative-brand-dots">
+<span class="w-2.5 h-2.5 rounded-full bg-neutral-900 dark:bg-white group-hover:bg-brand-accent transition-colors"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-neutral-900 dark:bg-white group-hover:bg-brand-accent transition-colors"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-neutral-900 dark:bg-white group-hover:bg-brand-accent transition-colors"></span>
+</div>
+<span class="ml-2 text-xs font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">Portfolio</span>
+</a>
+<!-- Desktop Nav -->
+<nav aria-label="Navigation principale" class="hidden md:flex items-center gap-8"><a class="text-xs uppercase tracking-widest font-semibold hover:text-blue-500 transition-colors text-neutral-800 dark:text-neutral-200" href="#hero">Accueil</a><a class="text-xs uppercase tracking-widest font-semibold hover:text-blue-500 transition-colors text-neutral-800 dark:text-neutral-200" href="#presentation">Présentation</a><a class="text-xs uppercase tracking-widest font-semibold hover:text-blue-500 transition-colors text-neutral-800 dark:text-neutral-200" href="#competences">Domaines &amp; Compétences</a><a class="text-xs uppercase tracking-widest font-semibold hover:text-blue-500 transition-colors text-neutral-800 dark:text-neutral-200" href="#galerie" onclick="switchGalleryTab('affiches')">Affiches &amp; Visuels</a><a class="text-xs uppercase tracking-widest font-semibold hover:text-blue-500 transition-colors text-neutral-800 dark:text-neutral-200" href="#galerie" onclick="switchGalleryTab('mockups')">Mockups</a><a class="text-xs uppercase tracking-widest font-semibold hover:text-blue-500 transition-colors text-neutral-800 dark:text-neutral-200" href="#galerie" onclick="switchGalleryTab('publicite')">Publicité</a><a class="text-xs uppercase tracking-widest font-semibold hover:text-blue-500 transition-colors text-neutral-800 dark:text-neutral-200" href="#presentation">Contact</a></nav>
+<!-- Top Right: Author Signature and Year -->
+<div class="flex items-center gap-3">
+<div class="text-right">
+
+<span class="block text-[11px] font-mono text-neutral-500 dark:text-neutral-400">2025 ©</span>
+</div>
+<a class="hidden sm:inline-flex items-center justify-center p-2 rounded-lg bg-green-500/10 text-green-500 hover:bg-green-500 hover:text-white transition-all text-xs font-semibold px-3 py-1.5" href="https://wa.me/237690974229" rel="noopener noreferrer" target="_blank" title="Contacter sur WhatsApp">
+<svg class="w-4 h-4 mr-1.5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
+          Direct Contact
+        </a>
+</div>
+</div>
+</header>
+<!-- END: TopBar -->
+<main>
+<!-- BEGIN: HeroCoverSection -->
+<section class="relative min-h-[92vh] flex items-center justify-center pt-20 px-4 sm:px-6 lg:px-8 bg-halftone text-neutral-900 border-b border-neutral-300 overflow-hidden" data-purpose="hero-cover" id="hero">
+<!-- Subtle artistic grain / halftones corners -->
+<div class="absolute inset-0 pointer-events-none opacity-40 bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:12px_12px]"></div>
+<div class="max-w-5xl w-full mx-auto relative z-10 text-center py-16 flex flex-col items-center justify-center">
+<!-- Welcome intro uppercase tracker -->
+<span class="inline-block mb-4 text-sm sm:text-base md:text-lg font-black tracking-[0.28em] text-neutral-800 uppercase">
+          Bienvenue dans mon
+        </span>
+<!-- Giant Bold Typography Display -->
+<h1 class="text-6xl sm:text-8xl md:text-9xl lg:text-[11.5rem] font-black font-syne tracking-tighter leading-none text-black select-none drop-shadow-sm mb-4">
+          PORTFOLIO
+        </h1>
+<!-- Year badge -->
+<div class="inline-flex items-center justify-center gap-2 px-4 py-1 rounded-full border border-neutral-400/40 text-neutral-700 font-medium text-sm sm:text-base tracking-widest mb-14 bg-white/40 backdrop-blur-xs">
+<span class="">2025 ©</span>
+</div>
+<!-- Callout arrow indicator matching IMAGE_11 "Glisser vers la gauche / défiler" -->
+<div class="flex flex-col items-center gap-3">
+<a class="group flex items-center gap-3 bg-neutral-900 hover:bg-brand-blue text-white px-6 py-3.5 rounded-full text-xs font-bold uppercase tracking-widest transition-all duration-300 shadow-xl hover:shadow-blue-900/30" href="#presentation">
+<span class="">Découvrir le profil</span>
+<svg class="w-4 h-4 transform group-hover:translate-y-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 14l-7 7m0 0l-7-7m7 7V3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+<span class="text-[11px] font-semibold text-neutral-500 tracking-wider uppercase mt-1 flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-brand-blue animate-ping"></span>
+            Création graphique • Identite visuelle • Cameroun
+          </span>
+</div>
+</div>
+</section>
+<!-- END: HeroCoverSection -->
+<!-- BEGIN: PresentationSection -->
+<section class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-brand-black relative overflow-hidden border-b border-neutral-800" data-purpose="about-me-section" id="presentation">
+<!-- Dark backdrop textures & ambient glow -->
+<div class="absolute -top-32 -left-32 w-96 h-96 bg-blue-700/15 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-32 -right-32 w-96 h-96 bg-red-600/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="max-w-6xl mx-auto">
+<!-- Section label -->
+<div class="flex items-center gap-3 mb-10">
+<span class="w-3 h-3 rounded-full bg-yellow-400 pulse-dot"></span>
+<p class="text-xs uppercase tracking-widest font-bold text-neutral-400">Section I • Présentation de l'Artiste</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Column Left: Image presentation with national identity -->
+<div class="lg:col-span-5 relative flex justify-center">
+<div class="relative w-full max-w-sm sm:max-w-md rounded-2xl overflow-hidden shadow-2xl border border-neutral-700/60 bg-neutral-900 group">
+<!-- Provided Author Portrait image from dataset -->
+<img alt="NGANG PONGOH" class="w-full h-auto object-cover group-hover:scale-102 transition-transform duration-500" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCklUBRg6nA5-t97XZegIomEFMlPFlzbn9UViBCz2dzUMgt-DcX5NMpnz2EOrQ1KxPL70h_xZ4PlNz1MQeXgNhr0RGouHCCmyK07LklVzeg1ZYX-KMFFbSNgWxu1Cf1Au9t0QjaQC4yaSV5QXiEJmC0nvdLCOOtPX5wPqB4ak9wfA5An10NQNmlpxN6j-ERLo-sTGqliqxqFQANJJsxxxBBvCSyPFd3oHrUZIPGb97BsoNVvusj15V_BztPTqpMfV4IdbU">
+<!-- Cultural Country Badge / Burkina Faso pride icon overlay -->
+<div class="absolute bottom-4 left-4 flex items-center gap-2.5 bg-black/80 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/10 shadow-lg">
+<span class="relative flex h-3.5 w-3.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-bfGreen opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-brand-bfRed"></span>
+</span>
+<span class="text-xs font-bold text-white tracking-wide flex items-center gap-1.5">Cameroun</span>
+</div>
+</div>
+</div>
+<!-- Column Right: Verbatim Biography & Direct Contact -->
+<div class="lg:col-span-7 flex flex-col justify-center space-y-8">
+<div>
+<!-- Big "Salut !" from Image_8 layout -->
+<h2 class="text-6xl sm:text-7xl lg:text-8xl font-black font-syne tracking-tight text-white mb-6">
+                Salut !
+              </h2>
+<!-- Verbatim text transcription -->
+<p class="text-lg sm:text-xl text-neutral-300 font-normal leading-relaxed text-justify sm:text-left">
+                Je me nomme NGANG PONGOH PHILIIPE EMMANUEL,&nbsp; etudiant dans les Metiers du Multimedia et de l'Internet me specialisant en tant que&nbsp;&nbsp;<span class="text-blue-400 font-medium">graphiste/ designeur</span>&nbsp;Camerounais. J'ai entamé cette voie il y'a de cela <strong class="text-white font-bold">1 an</strong>&nbsp;et c'est toujours une découverte pour moi chaque jour que j'entame un nouveau projet.
+              </p>
+<p class="text-base sm:text-lg text-neutral-400 font-normal leading-relaxed mt-4 text-justify sm:text-left">
+                Quand ma passion pour l'art et le graphisme se sont réunis, je n'ai jamais pris autant de plaisir à donner vie à ce que l'être humain peut imaginer.
+              </p>
+</div>
+<!-- Contact quick badges (WhatsApp, Call, Mail) exactly from image -->
+<div class="glass-card rounded-2xl p-6 border border-neutral-700/50 space-y-4" data-purpose="contact-card">
+<h3 class="text-xs uppercase tracking-wider font-bold text-neutral-400 flex items-center gap-2">
+<svg class="w-4 h-4 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+                Canaux de Contact Directs
+              </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+<!-- WhatsApp -->
+<a class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-green-600/20 hover:border-green-500/50 border border-neutral-800 transition-all group" href="https://wa.me/237690974229" rel="noopener noreferrer" target="_blank">
+<div class="w-10 h-10 rounded-lg bg-green-500/20 text-green-400 flex items-center justify-center font-bold">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
+</div>
+<div>
+<span class="block text-[11px] uppercase text-neutral-400 font-semibold tracking-wider">WhatsApp</span>
+<span class="text-sm font-bold text-white group-hover:text-green-400 transition-colors">+237 690974229</span>
+</div>
+</a>
+<!-- Phone Call -->
+<a class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-blue-600/20 hover:border-blue-500/50 border border-neutral-800 transition-all group" href="tel:+237690974229"><div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div><span class="block text-[11px] uppercase text-neutral-400 font-semibold tracking-wider">Appel Direct</span><span class="text-sm font-bold text-white group-hover:text-blue-400 transition-colors">+237 690 97 42 29</span></div></a>
+</div>
+<!-- Email Row -->
+<a class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-neutral-800 border border-neutral-800 transition-all group" href="mailto:thegraphist9@gmail.com" target="_blank" rel="noopener noreferrer"><div class="w-10 h-10 rounded-lg bg-red-500/20 text-red-400 flex items-center justify-center font-bold"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="overflow-hidden"><span class="block text-[11px] uppercase text-neutral-400 font-semibold tracking-wider">Email Professionnel</span><span class="text-sm font-bold text-white group-hover:text-yellow-400 transition-colors truncate block">thegraphist9@gmail.com</span></div></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: PresentationSection -->
+<!-- BEGIN: CompetencesAndSoftwareSection -->
+<section class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-dark-mesh text-white border-b border-neutral-800 relative" data-purpose="skills-and-tools" id="competences">
+<div class="max-w-6xl mx-auto">
+<!-- Header title -->
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-xs uppercase tracking-widest font-bold text-blue-400 block mb-2">Expertise Visuelle &amp; Créative</span>
+<h2 class="text-3xl sm:text-5xl font-black font-syne tracking-tight">DOMAINES &amp; COMPÉTENCES</h2>
+<p class="text-neutral-400 text-sm sm:text-base mt-3">Maîtrise technique des outils standards de l'industrie alliée à une sensibilité artistique contemporaine.</p>
+</div>
+<!-- Section content layout matching IMAGE_10 -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Softwares & Skills List -->
+<div class="lg:col-span-7 space-y-8">
+<!-- Logiciels Utilisés -->
+<div class="glass-card rounded-2xl p-6 sm:p-8" data-purpose="software-suite">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-lg font-extrabold uppercase tracking-wider text-white flex items-center gap-3">
+<svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                  Logiciels Utilisés
+                </h3>
+<span class="text-xs font-mono text-neutral-400">Suite Adobe Pro</span>
+</div>
+<!-- Software Badges with authentic Adobe colors -->
+<div class="grid grid-cols-3 sm:grid-cols-6 gap-3">
+<!-- Photoshop -->
+<div class="bg-black/60 rounded-xl p-3.5 border border-sky-500/40 text-center flex flex-col items-center justify-center hover:scale-105 transition-transform shadow-lg shadow-sky-950/30">
+<span class="text-xl font-black text-[#31A8FF] font-mono">Ps</span>
+<span class="text-[10px] text-neutral-300 font-medium mt-1">Photoshop</span>
+</div>
+<!-- Illustrator -->
+<div class="bg-black/60 rounded-xl p-3.5 border border-amber-600/40 text-center flex flex-col items-center justify-center hover:scale-105 transition-transform shadow-lg shadow-amber-950/30">
+<span class="text-xl font-black text-[#FF9A00] font-mono">Ai</span>
+<span class="text-[10px] text-neutral-300 font-medium mt-1">Illustrator</span>
+</div>
+<!-- After Effects -->
+
+<!-- InDesign -->
+
+<!-- Lightroom -->
+
+<!-- Premiere Pro -->
+<div class="bg-black/60 rounded-xl p-3.5 border border-indigo-600/40 text-center flex flex-col items-center justify-center hover:scale-105 transition-transform shadow-lg shadow-indigo-950/30">
+
+
+</div>
+</div>
+</div>
+<!-- Compétences Réelles -->
+<div class="glass-card rounded-2xl p-6 sm:p-8" data-purpose="core-competencies">
+<h3 class="text-lg font-extrabold uppercase tracking-wider text-white mb-6 flex items-center gap-3">
+<svg class="w-5 h-5 text-yellow-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                Compétences Clés
+              </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-center gap-3 p-3 rounded-lg bg-white/5 border border-white/5">
+<span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
+<span class="text-base font-semibold text-neutral-200">Graphic Design</span>
+</div>
+
+
+<div class="flex items-center gap-3 p-3 rounded-lg bg-white/5 border border-white/5">
+<span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
+<span class="text-base font-semibold text-neutral-200">Poster &amp; Flyers Design</span>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-white/5 border border-white/5">
+<span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
+<span class="text-base font-semibold text-neutral-200">Logos</span>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-white/5 border border-white/5">
+<span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
+<span class="text-base font-semibold text-neutral-200">Impression &amp; Pré-presse</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Centres d'intérêts & Cultural inspiration illustration from image -->
+<div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+<div class="glass-card rounded-2xl p-6 sm:p-8 flex-1 flex flex-col justify-between" data-purpose="interests">
+<div>
+<h3 class="text-lg font-extrabold uppercase tracking-wider text-white mb-6 flex items-center gap-3">
+<svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                  Centres d'intérêts
+                </h3>
+<!-- List of interests verbatim from IMAGE_10 -->
+<div class="space-y-3">
+<div class="flex items-center justify-between py-2 border-b border-white/10 text-neutral-300">
+<span class="font-medium text-base">Art &amp; Créativité</span>
+<span class="text-xs text-neutral-400 uppercase tracking-widest font-mono">01</span>
+</div>
+<div class="flex items-center justify-between py-2 border-b border-white/10 text-neutral-300">
+<span class="font-medium text-base">Culture &amp; Héritage Africain</span>
+<span class="text-xs text-neutral-400 uppercase tracking-widest font-mono">02</span>
+</div>
+<div class="flex items-center justify-between py-2 border-b border-white/10 text-neutral-300">
+<span class="font-medium text-base">Design Visuel &amp; Typographie</span>
+<span class="text-xs text-neutral-400 uppercase tracking-widest font-mono">03</span>
+</div>
+
+
+
+</div>
+</div>
+<!-- Cultural & Artistic Badge from Image 10 Composition -->
+<div class="mt-8 pt-6 border-t border-white/10 bg-gradient-to-r from-blue-900/40 to-transparent p-4 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-yellow-400/20 text-yellow-400 flex items-center justify-center shrink-0">
+<!-- Vector Pen tool icon inspired by top right of image 10 -->
+<svg class="w-6 h-6 stroke-current" fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<p class="text-xs text-neutral-300 leading-snug">
+                  Inspiration puisée dans les symboles traditionnels camerounais, les masques ancestraux et les dynamiques graphiques modernes.
+                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: CompetencesAndSoftwareSection -->
+<!-- BEGIN: GallerySection -->
+<section class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-brand-deepblue relative text-white" data-purpose="portfolio-gallery-section" id="galerie"><div class="max-w-7xl mx-auto"><div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6"><div><span class="text-xs uppercase tracking-widest font-bold text-blue-300">Portfolio &amp; Travaux Réalisés</span><h2 class="text-4xl sm:text-6xl font-black font-syne tracking-tight mt-1 text-white">Galerie</h2></div><p class="text-neutral-300 max-w-md text-sm">Explorez les créations d'affiches, visuels publicitaires et mises en situation mockups pour marques et institutions.</p></div><div class="flex flex-wrap items-center gap-3 mb-10 border-b border-white/10 pb-5"><button id="tab-btn-tous" onclick="switchGalleryTab('tous')" class="gallery-filter-btn px-6 py-2.5 rounded-full text-xs uppercase tracking-widest font-bold bg-white text-neutral-900 shadow-md transition-all">Tous</button><button id="tab-btn-publicite" onclick="switchGalleryTab('publicite')" class="gallery-filter-btn px-6 py-2.5 rounded-full text-xs uppercase tracking-widest font-bold bg-white/10 hover:bg-white/20 text-white transition-all">Publicité</button><button id="tab-btn-affiches" onclick="switchGalleryTab('affiches')" class="gallery-filter-btn px-6 py-2.5 rounded-full text-xs uppercase tracking-widest font-bold bg-white/10 hover:bg-white/20 text-white transition-all">Affiches &amp; Visuels</button><button id="tab-btn-mockups" onclick="switchGalleryTab('mockups')" class="gallery-filter-btn px-6 py-2.5 rounded-full text-xs uppercase tracking-widest font-bold bg-white/10 hover:bg-white/20 text-white transition-all">Mockups</button></div><div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"><div class="gallery-item group relative overflow-hidden rounded-2xl bg-[#1a1b1f] border border-white/10 hover:border-[#2b47fc]/50 transition-all duration-300 flex flex-col" data-category="affiches">
+     <div class="relative overflow-hidden bg-black/40 aspect-[3/4] flex items-center justify-center p-3">
+       <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgDl1StnTuUinM-aboaRpEixLUGmw9hE4xMzKv-2CXnbc2r8CCCO6o2WvMqm7TWT_UPn-AidAAJRk9aFQpCcqveCP0R9EVBH308aP8DsYquOTye7rXnWzu7LRZeu3BH4wtkODV9FzB0mJgtafsLB2Ye_B2tnQXMcFuOGMRU4cAWmVzxYxhtzchMCvLINoPYzWgG2spjf5gdmdzlrhe9z-U35fTxSTHwi_DXfvH2b4MBH7_Nbv8mIrMJx2J1PiIBGaOELg" alt="Porsche GT3 - Rapide &amp; Elégant" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl">
+       <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+         <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Affiches &amp; Visuels</span>
+       </div>
+     </div>
+     <div class="p-4 flex flex-col justify-between flex-grow">
+       <div>
+         <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">Automobile &amp; Luxe</span>
+         <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Porsche GT3</h4>
+         <p class="text-neutral-400 text-sm mt-1">Rapide &amp; Elégant — Affiche publicitaire haute performance</p>
+       </div>
+     </div>
+   </div>
+<div class="gallery-item group relative overflow-hidden rounded-2xl bg-[#1a1b1f] border border-white/10 hover:border-[#2b47fc]/50 transition-all duration-300 flex flex-col" data-category="affiches">
+     <div class="relative overflow-hidden bg-black/40 aspect-[3/4] flex items-center justify-center p-3">
+       <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeR31mwUJ0l4T9vvxbRPNtPKWovSIKHbAGn4TspayerKcU6TPX_4ZwWa8KPKN-UZz2rw7g3B-1Kh_E2hsigJV_KxaLsEHWZi8dGv2jX_pS0_75ogh4UkbwqAGkBCQm3H9aBnCP7fFzBMvjwQcHb5WRKQ9kjReXbrRQ-DG3tQlju2QTOZallecVrT63k_h-95esO41_7D0jx3erQrnmtF_mU7FTzbnm-nhHhPVlzNDElUv_gW6_02_By678dMSwXnP3HNM" alt="Nike - Go after Your Dream" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl">
+       <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+         <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Affiches &amp; Visuels</span>
+       </div>
+     </div>
+     <div class="p-4 flex flex-col justify-between flex-grow">
+       <div>
+         <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">Sportswear</span>
+         <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Nike Basketball</h4>
+         <p class="text-neutral-400 text-sm mt-1">Go after Your Dream — Conception d'affiche urbaine &amp; dynamique</p>
+       </div>
+     </div>
+   </div>
+<div class="gallery-item group relative overflow-hidden rounded-2xl bg-[#1a1b1f] border border-white/10 hover:border-[#2b47fc]/50 transition-all duration-300 flex flex-col" data-category="affiches">
+     <div class="relative overflow-hidden bg-black/40 aspect-[3/4] flex items-center justify-center p-3">
+       <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYVb-eiCHm90NvqAzRjG49JpGLZ2_v3KJLriUvfTHpuxVYS_l0peHILxAHONqSjlApP0wUUndAv4xALFw8HpDAf4FY7I97DbnxLpw7pjb_UWDj-EANoMYh9GDjpGHFLL7A3dqw9xKGWNIv9VUG_CXAKa0COa6a5OPuez3W10RXN_tmDFyTTgH-euuSIH20voKPTk1poH_5zPZ_OSJJ79qD-LUe_DoymXI9BeU_-qiGV34tu3gSbhOvjKtA4SqS4maLYX0" alt="Nike New Futurist Collection" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl">
+       <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+         <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Affiches &amp; Visuels</span>
+       </div>
+     </div>
+     <div class="p-4 flex flex-col justify-between flex-grow">
+       <div>
+         <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">Sneakers &amp; Concept</span>
+         <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Nike Futurist</h4>
+         <p class="text-neutral-400 text-sm mt-1">New Futurist Collection — Visuel produit futuriste</p>
+       </div>
+     </div>
+   </div>
+<div class="gallery-item group relative overflow-hidden rounded-2xl bg-[#1a1b1f] border border-white/10 hover:border-[#2b47fc]/50 transition-all duration-300 flex flex-col" data-category="affiches">
+     <div class="relative overflow-hidden bg-black/40 aspect-[3/4] flex items-center justify-center p-3">
+       <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgVrrvjfAlH-4x63-v0Gbs6TKMBnIhMkmrfLOyiEvNZJ0xsPCIVoBBlD1lcvT88vO044TwXZH3YgbBkTDJ6A5r6rvtA2fInB-foaoN0JswxIt8UR5T8twEO7xvfTcvt69L9kXGS_purdp1LZgKg5dRxL9mo2K6F-6ktv4bBfxgYXsDLJ5eOJVtbbm6UESfFPVoX2xd9CfTLsKuEtMNrCI2smVItXRXSY3XMF5n0FhgoTo_QTgFEDjk4F1sABJ4b-sGj7I" alt="Coco Chanel Parfum" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl">
+       <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+         <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Affiches &amp; Visuels</span>
+       </div>
+     </div>
+     <div class="p-4 flex flex-col justify-between flex-grow">
+       <div>
+         <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">Parfumerie &amp; Cosmétique</span>
+         <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Coco Chanel</h4>
+         <p class="text-neutral-400 text-sm mt-1">La touche de senteur qu'il vous faut — Visuel produit de prestige</p>
+       </div>
+     </div>
+   </div>
+<div class="gallery-item group relative overflow-hidden rounded-2xl bg-[#1a1b1f] border border-white/10 hover:border-[#2b47fc]/50 transition-all duration-300 flex flex-col" data-category="affiches">
+     <div class="relative overflow-hidden bg-black/40 aspect-[3/4] flex items-center justify-center p-3">
+       <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQVA9ktOy8w7UuEaKfXpDnZfG1pQxtly6hotlbqVEDFN_0bgyZNgGIOq5907h4UToRxEIGmU_PGDAnhk66pyxu1xkB10LizgmSMP0j_AffF7o2H4LhZDeNcxfeBuh8tg5zBplvXWKU7EcUeNmVev-z3yQaW2BVBCHiMn48YhHx4SEwjbz5bNPXdH5_ywD83oY-ucicax6WM9eBoNOxe6fUVKRGRdlvo59Xi7BFY8HGifR7f5kXXrKS2PU0JKewChfYDr0" alt="Spécial Grillarde" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl">
+       <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+         <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Affiches &amp; Visuels</span>
+       </div>
+     </div>
+     <div class="p-4 flex flex-col justify-between flex-grow">
+       <div>
+         <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">Food &amp; Restauration</span>
+         <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Spécial Grillarde</h4>
+         <p class="text-neutral-400 text-sm mt-1">Affiche promotionnelle &amp; commerciale — Order Now</p>
+       </div>
+     </div>
+   </div><div class="gallery-item project-card group relative bg-[#1a1b1f] border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all duration-300 flex flex-col" data-category="publicite">
+  <div class="relative overflow-hidden bg-black/40 flex items-center justify-center">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyFtGxrSDgsS9GGx_dY4ASxPSU7Z_FI6w_V9AAw9kPG6KU15eHORjxhcbl2v5fzOGiH0f8nPq6HhGIqjgjxkOhnojcNpRiDYNYuomY1JePXM9m5WW6w0jymdhkrJga0oylZSs06xtjOvWBJm41OHzXYGHOChQNODHzKCr95TWsCtf_Ms-acNStdwXfh1O6mzNgwoCACtvfCPZ0EDFncG5b8u99eo-tLoqUxtypzP67zVMW11nVJ3hiJ5rrxNX94KqWE-M" alt="Oraimo Pods" class="w-full h-auto object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+      <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Publicité</span>
+    </div>
+  </div>
+  <div class="p-4 flex flex-col justify-between flex-grow">
+    <div>
+      <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">PUBLICITÉ • AUDIO</span>
+      <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Oraimo Pods</h4>
+      <p class="text-neutral-400 text-sm mt-1">Une immersion totale - Casque audio sans fil</p>
+    </div>
+  </div>
+</div>
+<div class="gallery-item project-card group relative bg-[#1a1b1f] border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all duration-300 flex flex-col" data-category="publicite">
+  <div class="relative overflow-hidden bg-black/40 flex items-center justify-center">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeB9GqC5NkMG0GOhgdtlciWHyDhkDmjJbgd7VXQ1s4Wg4Qzo26HKuFckyIoa-Pl-5rgEG4YD99lsUj9C_Rgyf7t-kFEhQBI6hvtPMe3EXXbWKVnqwFtJEeAN2oZB5mRRRqADeHJomslyfYBTC2VRyeBCqef7OyTgpNpyJo3Qf_GFgTeykho6yI9n0udb5wJuskQQ_B_5uKcCVNwZrsxOjCGIU2vSCrA4hHPqOPk7STP9vCJ_A2AreYSeunM1_lmdXIXdk" alt="Victoria's Secret" class="w-full h-auto object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+      <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Publicité</span>
+    </div>
+  </div>
+  <div class="p-4 flex flex-col justify-between flex-grow">
+    <div>
+      <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">PUBLICITÉ • BEAUTÉ</span>
+      <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Victoria's Secret</h4>
+      <p class="text-neutral-400 text-sm mt-1">Plus qu'un parfum... une signature</p>
+    </div>
+  </div>
+</div>
+<div class="gallery-item project-card group relative bg-[#1a1b1f] border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all duration-300 flex flex-col" data-category="publicite">
+  <div class="relative overflow-hidden bg-black/40 flex items-center justify-center">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAK172G7hQMObqmFIWAWwBCX_itc8UvBO6wh3T_a90KAvSwHF-u7_l4S8VegBf83Ywfd9frB7SpVAq8Pw1ivMOsYmM2rSI_mUsn-Ut0nClZSl4ODEu8jx0XdO7hGQw6JiKckc5Ut8yjiZaNI9rY0o_sU2-H4UH7v75AhS2ezb2TYyoNnYiULNa1nCJBAQqzQRd2LDsINruex34E-JVdjG-aFyBoK1tYN-OxzoJVD5P5gJvmDvf9kZDoH7v8VWSlUTItSI" alt="Wardah Skin Cream" class="w-full h-auto object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+      <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Publicité</span>
+    </div>
+  </div>
+  <div class="p-4 flex flex-col justify-between flex-grow">
+    <div>
+      <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">PUBLICITÉ • COSMÉTIQUE</span>
+      <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Wardah Skin Cream</h4>
+      <p class="text-neutral-400 text-sm mt-1">Highest GLOW - Soin visage hydratant</p>
+    </div>
+  </div>
+</div>
+<div class="gallery-item project-card group relative bg-[#1a1b1f] border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all duration-300 flex flex-col" data-category="publicite">
+  <div class="relative overflow-hidden bg-black/40 flex items-center justify-center">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaKKoQCJRyDG_JzBaqPLt55C80IjnE7EXlplrY2p4025Z8P7jGmvpYEsl8BqyFZctUxYd9-xUzQztHgKaE0jnoM0FGrz-3SnaJ8LMfTtDydEkt0VGYluiALjmMBstsoFwSWEcbfsGKqnpN6mPZuzfw0YDIuyp_u5ErnDceh8I1F6xb1SJdFcpTqweTSnXk2lIsLx5REbttIIdOwjnYl7J7g7Necgn8R16Va0TCosBe6mStw7VwBBhGBpeMDRI35YqhLcI" alt="Neutrogena Hydro Boost" class="w-full h-auto object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+      <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Publicité</span>
+    </div>
+  </div>
+  <div class="p-4 flex flex-col justify-between flex-grow">
+    <div>
+      <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">PUBLICITÉ • SOIN</span>
+      <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Neutrogena Hydro Boost</h4>
+      <p class="text-neutral-400 text-sm mt-1">Water Gel - Formule acide hyaluronique</p>
+    </div>
+  </div>
+</div>
+<div class="gallery-item project-card group relative bg-[#1a1b1f] border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all duration-300 flex flex-col" data-category="publicite">
+  <div class="relative overflow-hidden bg-black/40 flex items-center justify-center">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvf1vy7We6zok0-3S_cp1w2YXXdOvjdullUeuJ1IpH55uxbv4dQqsOO41EaEAVIqCb0yqGfao0f0apNMYo8yBKPw_McRi1rIiariOJp9vsK2-jZzIwYk5vybwYyACbCphw9gv-NwWlQqA_bFDSFl4BupOX-aES4wXlponJl5B2_-fgOw0MRwg3qoVJsc65qOTFQ3EXsy21BRNnykjHbYO69pIhi7KmrpriAM2nhHml6OCAx5VAKEj2aMZ0NxjDryv-24c" alt="Fenty Beauty" class="w-full h-auto object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+      <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Publicité</span>
+    </div>
+  </div>
+  <div class="p-4 flex flex-col justify-between flex-grow">
+    <div>
+      <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">PUBLICITÉ • MAKEUP</span>
+      <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Fenty Beauty</h4>
+      <p class="text-neutral-400 text-sm mt-1">Campagne promotionnelle cosmétique éclat</p>
+    </div>
+  </div>
+</div>
+<div class="gallery-item project-card group relative bg-[#1a1b1f] border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all duration-300 flex flex-col" data-category="publicite">
+  <div class="relative overflow-hidden bg-black/40 flex items-center justify-center">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1I5YZcPMLSovXacZ-LxTwLDmDqXmHEtA-8WUglTXdEkq2CU-0BjC7RxMQls4iIGuhYyGBk4IIf5ZXAtTDX54yQAxXYfhH9hEcR3Y5DMiEZhUhOY434CvqxqwW303ig8IbNfWKl2WwqSnI6cIJdZkl5G7Xgv3CW1uigtyd3ueUleYssxW-faH7jlI0aRB4DSf9cNTA4p2qnIHs81chnYOx-EQMOujakNumnAP9eObl9eAvvuC0m-Mc71lbXxQJjRVJzzk" alt="Création Visuels Impactants" class="w-full h-auto object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+      <span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Publicité</span>
+    </div>
+  </div>
+  <div class="p-4 flex flex-col justify-between flex-grow">
+    <div>
+      <span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">PUBLICITÉ • CONCEPT</span>
+      <h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Création de Visuels Impactants</h4>
+      <p class="text-neutral-400 text-sm mt-1">Campagne VR / 3D &amp; identité visuelle moderne</p>
+    </div>
+  </div>
+</div><div class="gallery-item project-card group relative overflow-hidden rounded-2xl bg-[#1a1b1f] border border-white/10 hover:border-[#2b47fc]/50 transition-all duration-300 flex flex-col" data-category="mockups"><div class="relative overflow-hidden bg-black/40 aspect-[3/4] flex items-center justify-center p-3"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4qPV6_Oomx8fSFQ5TsuDKgPbJRR2dT7FLgxs88sTfB2RfPo8JLiFCdJcKKbRm3ycPCA-P40lJzgsuTKYn1jDY6IIbVij8qHwPwlL7zdMg9aCV9uZKbzg6Aaunhtfg2Sf09kbhE6mgPZjKEz4hhyCxHYbOTxoHaO_RaKQBlqGLkBwjn4kiVSrf-G2oq1i028HRuPqXSzsIx9hgWexRLKkUkEa0EDJNFa19WASUWl2xNYqzin5MXXWy_wAZdSG28J33OnI" alt="Gobelet Mockup - Terenza Coffee" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl"><div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4"><span class="text-xs uppercase tracking-wider text-white font-mono bg-[#2b47fc] px-2.5 py-1 rounded-full">Mockups</span></div></div><div class="p-4 flex flex-col justify-between flex-grow"><div><span class="text-xs text-[#2b47fc] font-semibold tracking-wider uppercase">MOCKUPS &amp; PACKAGING</span><h4 class="text-white font-bold text-lg mt-1 group-hover:text-[#2b47fc] transition-colors">Terenza Coffee</h4><p class="text-neutral-400 text-sm mt-1">Gobelet Mockup - Packaging &amp; Design produit café</p></div></div></div></div></div></section>
+<!-- END: GallerySection -->
+<!-- BEGIN: QuickCTASection -->
+<section class="py-16 bg-neutral-950 border-t border-neutral-800 px-4 text-center" data-purpose="hire-cta">
+<div class="max-w-4xl mx-auto">
+<h2 class="text-2xl sm:text-4xl font-extrabold text-white mb-4">Un projet de graphisme ou identité de marque ?</h2>
+<p class="text-neutral-400 mb-8 max-w-xl mx-auto text-sm sm:text-base">
+          Disponible pour des collaborations au&nbsp; Cameroun&nbsp; et à l'international. Donnons vie ensemble à vos idées.
+        </p>
+<div class="flex flex-wrap items-center justify-center gap-4">
+<a class="px-6 py-3.5 rounded-full bg-green-600 hover:bg-green-500 text-white font-bold text-sm tracking-wide inline-flex items-center gap-2 shadow-lg transition-transform hover:-translate-y-0.5" href="https://wa.me/237690974229" rel="noopener noreferrer" target="_blank">
+<span class="">Démarrer sur WhatsApp</span>
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+<a class="px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold text-sm tracking-wide border border-white/20 inline-flex items-center gap-2 transition-colors" href="mailto:thegraphist9@gmail.com">
+<span class="">Envoyer un brief par Email</span>
+</a>
+</div>
+</div>
+</section>
+<!-- END: QuickCTASection -->
+</main>
+<!-- BEGIN: MainFooter -->
+<footer class="bg-black text-neutral-400 py-12 px-4 sm:px-6 lg:px-8 border-t border-neutral-900" data-purpose="site-footer">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+<!-- Brand & Copyright -->
+<div class="text-center md:text-left">
+<p class="text-lg font-black font-syne text-white tracking-wider uppercase">NGANG PONGOH PHILIPPE EMMANUEL</p>
+<p class="text-xs text-neutral-500 mt-1">Graphiste &amp;&nbsp; • Cameroun • 2025 ©</p>
+</div>
+<!-- Footer Contact Recap -->
+<div class="flex flex-wrap items-center justify-center gap-6 text-xs font-mono"><a class="hover:text-white transition-colors" href="tel:+237690974229">Tél: +237 690-97-42-29</a><span class="">•</span><a class="hover:text-green-400 transition-colors" href="https://wa.me/237690974229" rel="noopener noreferrer" target="_blank">WhatsApp: +237 690-97-42-29</a><span class="">•</span><a class="hover:text-yellow-400 transition-colors" href="mailto:thegraphist9@gmail.com" target="_blank" rel="noopener noreferrer">thegraphist9@gmail.com</a></div>
+<!-- Back to top button -->
+<a aria-label="Remonter en haut de page" class="text-xs uppercase tracking-widest text-neutral-400 hover:text-white transition-colors flex items-center gap-1.5" href="#hero">
+<span class="">Haut de page</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 10l7-7m0 0l7 7m-7-7v18" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+</footer>
+<!-- END: MainFooter -->
+<!-- BEGIN: BottomStickyNavigation (Mobile & Compact Display) -->
+<!-- Recreating the bottom tabs layout from original design images: PRÉSENTATION, DOMAINES ET COMPÉTENCES, GALERIE -->
+<nav aria-label="Navigation mobile" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[94%] max-w-lg glass-nav rounded-2xl p-1.5 shadow-2xl flex items-center justify-between md:hidden"><a class="flex-1 py-2 px-1 text-center rounded-xl text-[10px] font-bold tracking-tight uppercase text-neutral-300 hover:text-white hover:bg-white/10 transition-colors" href="#presentation">Présentation</a><a class="flex-1 py-2 px-1 text-center rounded-xl text-[10px] font-bold tracking-tight uppercase text-neutral-300 hover:text-white hover:bg-white/10 transition-colors" href="#competences">Compétences</a><a class="flex-1 py-2 px-1 text-center rounded-xl text-[10px] font-bold tracking-tight uppercase text-neutral-300 hover:text-white hover:bg-white/10 transition-colors" href="#galerie" onclick="switchGalleryTab('publicite')">Publicité</a><a class="flex-1 py-2 px-1 text-center rounded-xl text-[10px] font-bold tracking-tight uppercase bg-white text-black shadow-md" href="#galerie" onclick="switchGalleryTab('tous')">Galerie</a></nav>
+<!-- END: BottomStickyNavigation -->
+<!-- BEGIN: LightboxModal -->
+<div class="fixed inset-0 z-50 bg-black/95 backdrop-blur-md items-center justify-center p-4 hidden" data-purpose="lightbox-view" id="lightbox-modal" onclick="closeLightbox(event)">
+<div class="relative max-w-5xl w-full max-h-[90vh] flex flex-col items-center">
+<!-- Close button -->
+<button aria-label="Fermer la vue agrandie" class="absolute -top-12 right-0 text-white/80 hover:text-white text-sm uppercase tracking-wider font-bold flex items-center gap-1.5 bg-neutral-800/80 px-3 py-1.5 rounded-full" onclick="forceCloseLightbox()">
+<span class="">Fermer</span>
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+<!-- Dynamic Lightbox Content -->
+<img alt="Aperçu grand format" class="max-h-[80vh] w-auto max-w-full rounded-lg shadow-2xl border border-neutral-800 object-contain" id="lightbox-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi9rIpYzhbPM5xj74Dz4FVwy7m9JAVr4xm0f_q29R-1MvSVNUPIVfYP2T-MsiySnEfcyfLIdSSgd6_but9RvWp3MjATis8UQTf9c-wv6F3WVKeLZw3G3F4am7_vc-FJvJZv1iwQ9rycUCliMn2WTzMIEtpnGNeuk0dTOPwl45cRSmIgYt0oDLrT75Kz19L5PdwuVffTSafUVwJkJNTEoYR5Zy5GiCsynlDF67x6T3EGURvMd6UaM1yjoEn7u-smy4oCGY">
+<p class="text-sm font-semibold text-neutral-300 mt-4 tracking-wide text-center" id="lightbox-caption">Logo &amp; Identité Visuelle — TERENZA COFFEE</p>
+</div>
+</div>
+<!-- END: LightboxModal -->
+<!-- BEGIN: InteractiveScripts -->
+<script data-purpose="portfolio-filtering">
+    // Filtering mechanism for portfolio gallery
+    function filterGallery(category) {
+      const items = document.querySelectorAll('.portfolio-item');
+      const buttons = document.querySelectorAll('.gallery-filter-btn');
+
+      // Update button styling
+      buttons.forEach(btn => {
+        if (btn.getAttribute('data-filter') === category) {
+          btn.classList.remove('bg-white/10', 'text-white');
+          btn.classList.add('bg-white', 'text-neutral-900', 'shadow-md');
+        } else {
+          btn.classList.remove('bg-white', 'text-neutral-900', 'shadow-md');
+          btn.classList.add('bg-white/10', 'text-white');
+        }
+      });
+
+      // Filter grid cards
+      items.forEach(item => {
+        const itemCategory = item.getAttribute('data-category');
+        if (category === 'all' || itemCategory === category) {
+          item.classList.remove('hidden');
+          setTimeout(() => {
+            item.style.opacity = '1';
+            item.style.transform = 'scale(1)';
+          }, 20);
+        } else {
+          item.style.opacity = '0';
+          item.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            item.classList.add('hidden');
+          }, 300);
+        }
+      });
+    }
+  </script>
+<script data-purpose="lightbox-interactivity">
+    // Lightbox modal opener & closer
+    function openLightbox(src, caption) {
+      const modal = document.getElementById('lightbox-modal');
+      const img = document.getElementById('lightbox-img');
+      const cap = document.getElementById('lightbox-caption');
+
+      img.src = src;
+      cap.textContent = caption || 'Projet — Mohamed MAÏGA';
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function forceCloseLightbox() {
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = 'auto';
+    }
+
+    function closeLightbox(event) {
+      if (event.target.id === 'lightbox-modal') {
+        forceCloseLightbox();
+      }
+    }
+
+    // Close on Escape key press
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        forceCloseLightbox();
+      }
+    });
+  </script>
+<!-- END: InteractiveScripts -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>
