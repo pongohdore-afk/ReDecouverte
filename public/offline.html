@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Hors ligne — Re-Découverte</title>
+    <meta name="theme-color" content="#135B38" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #F7F3EB;
+        color: #332010;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+        text-align: center;
+      }
+      .card {
+        max-width: 400px;
+        background: #fff;
+        border-radius: 1.5rem;
+        padding: 2.5rem 2rem;
+        box-shadow: 0 10px 40px rgba(51, 32, 16, 0.08);
+      }
+      .icon {
+        width: 64px; height: 64px;
+        margin: 0 auto 1.5rem;
+        background: #FF7A00;
+        border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 2rem;
+      }
+      h1 { font-size: 1.5rem; margin-bottom: 0.75rem; color: #135B38; }
+      p { color: #332010; opacity: 0.7; line-height: 1.6; margin-bottom: 1.5rem; }
+      button {
+        background: #FF7A00; color: #fff; border: none;
+        padding: 0.875rem 2rem; border-radius: 9999px;
+        font-weight: 600; font-size: 0.95rem; cursor: pointer;
+        transition: transform 0.15s;
+      }
+      button:active { transform: scale(0.96); }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="icon">✈️</div>
+      <h1>Vous êtes hors ligne</h1>
+      <p>
+        Re-Découverte a besoin d'une connexion pour charger les dernières
+        informations vérifiées sur le Cameroun. Vérifiez votre connexion
+        et réessayez.
+      </p>
+      <button onclick="window.location.reload()">Réessayer</button>
+    </div>
+  </body>
+</html>

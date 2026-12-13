@@ -52,37 +52,26 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        sidebar: {
-          DEFAULT: "hsl(var(--sidebar-background))",
-          foreground: "hsl(var(--sidebar-foreground))",
-          primary: "hsl(var(--sidebar-primary))",
-          "primary-foreground": "hsl(var(--sidebar-primary-foreground))",
-          accent: "hsl(var(--sidebar-accent))",
-          "accent-foreground": "hsl(var(--sidebar-accent-foreground))",
-          border: "hsl(var(--sidebar-border))",
-          ring: "hsl(var(--sidebar-ring))",
-        },
-        ink: {
-          950: "#07080a",
-          900: "#0a0c11",
-          850: "#0d1016",
-          800: "#12151d",
-          700: "#1a1f2b",
+        // Re-Découverte official brand colors
+        brand: {
+          cream: "#F7F3EB",
+          orange: "#FF7A00",
+          green: "#135B38",
+          dark: "#332010",
         },
       },
       fontFamily: {
-        syne: ["Syne", "ui-sans-serif", "system-ui", "sans-serif"],
-        sans: ['"Plus Jakarta Sans"', "ui-sans-serif", "system-ui", "sans-serif"],
-        mono: ['"JetBrains Mono"', "ui-monospace", "SFMono-Regular", "monospace"],
+        outfit: ["Outfit", "ui-sans-serif", "system-ui", "sans-serif"],
+        baloo: ["Baloo 2", "ui-sans-serif", "system-ui", "sans-serif"],
+        montserrat: ["Montserrat", "ui-sans-serif", "system-ui", "sans-serif"],
+        sans: ["Outfit", "ui-sans-serif", "system-ui", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
         "4xl": "2rem",
-      },
-      letterSpacing: {
-        tightest: "-0.055em",
+        full: "9999px",
       },
       keyframes: {
         "accordion-down": {

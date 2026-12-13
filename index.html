@@ -2,25 +2,61 @@
 <html lang="fr" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NGANG PONGOH PHILIPPE EMMANUEL — Graphiste &amp; Designer | Portfolio 2026</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Re-Découverte — Cameroun | Tourisme, Culture &amp; Sorties Urbaines</title>
     <meta
       name="description"
-      content="Portfolio de NGANG PONGOH, graphiste, designer Camerounais. Une passion au service de la création visuelle."
+      content="Re-Découverte : PWA dédiée au tourisme, à la valorisation culturelle et aux sorties urbaines au Cameroun. Explorez les 10 régions, leurs ethnies, leur histoire, leur gastronomie et des adresses vérifiées."
     />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307080a'/%3E%3Cpath d='M9 23V9l14 14V9' fill='none' stroke='%2338BDF8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#135B38" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Re-Découverte" />
+    <link rel="apple-touch-icon" href="/icons/icon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Re-Découverte — Cameroun" />
+    <meta
+      property="og:description"
+      content="Tourisme, culture et sorties urbaines au Cameroun. 10 régions, ethnies, histoire, gastronomie et adresses vérifiées."
     />
+    <meta property="og:locale" content="fr_CM" />
+
+    <!-- Fonts : Outfit (corps), Baloo 2 (titres expressifs), Montserrat (données pratiques) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Syne:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Enregistrement du Service Worker (PWA) — uniquement en production HTTPS
+      if ("serviceWorker" in navigator && location.protocol === "https:") {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker
+            .register("/sw.js")
+            .then(function (reg) {
+              console.log("[PWA] Service Worker enregistré:", reg.scope);
+            })
+            .catch(function (err) {
+              console.warn("[PWA] Échec d'enregistrement du SW:", err);
+            });
+        });
+      }
+    </script>
   </body>
 </html>
